@@ -1,0 +1,54 @@
+{
+ "name": "brainford-analytics",
+ "productName": "Brainford Analytics",
+ "version": "1.2.0",
+ "description": "Data analytics, risk and actuarial workspace",
+ "main": "main.js",
+ "author": "Brainford Holdings Limited",
+ "license": "UNLICENSED",
+ "scripts": {
+  "start": "electron .",
+  "dist": "electron-builder",
+  "dist:mac": "electron-builder --mac",
+  "dist:win": "electron-builder --win"
+ },
+ "dependencies": {
+  "docx": "^9.0.0",
+  "pg": "^8.13.0",
+  "exceljs": "^4.4.0",
+  "mysql2": "^3.11.0",
+  "mssql": "^11.0.1",
+  "sql.js": "^1.11.0"
+ },
+ "devDependencies": {
+  "electron": "^33.2.0",
+  "electron-builder": "^25.1.8"
+ },
+ "build": {
+  "appId": "ke.co.brainford.analytics",
+  "files": [
+   "main.js",
+   "preload.js",
+   "report.js",
+   "sources.js",
+   "renderer/**",
+   "node_modules/**",
+   "package.json"
+  ],
+  "mac": {
+   "category": "public.app-category.business",
+   "target": [
+    "dmg"
+   ]
+  },
+  "win": {
+   "target": [
+    "nsis"
+   ]
+  },
+  "nsis": {
+   "oneClick": false,
+   "allowToChangeInstallationDirectory": true
+  }
+ }
+}
