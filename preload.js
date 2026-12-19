@@ -1,0 +1,3 @@
+const {contextBridge,ipcRenderer}=require('electron');
+const i=c=>a=>ipcRenderer.invoke(c,a);
+contextBridge.exposeInMainWorld('bf',{dbQuery:i('db:query'),runScript:i('script:run'),exportReport:i('report:export'),pickFile:i('file:pick'),connList:i('conn:list'),connSave:i('conn:save'),connDelete:i('conn:delete'),loadExcel:i('src:excel'),loadUrl:i('src:url'),loadGsheet:i('src:gsheet'),storeGet:i('store:get'),storeSet:i('store:set'),authState:i('auth:state'),authLogin:i('auth:login'),authSetup:i('auth:setup'),authLogout:i('auth:logout'),authList:i('auth:list'),authSave:i('auth:save'),authDelete:i('auth:delete'),scriptCheck:i('script:check'),notify:i('app:notify'),getLogin:i('app:login:get'),setLogin:i('app:login:set')});
