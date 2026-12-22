@@ -1,0 +1,4 @@
+{"name":"brainford-analytics-server","version":"1.0.0","private":true,"description":"Shared server and mobile viewer for Brainford Analytics","main":"server.js","engines":{"node":">=20"},
+"scripts":{"start":"node server.js","test":"node test/run.js && node test/e2e.js"},
+"dependencies":{"archiver":"^7.0.1","docx":"^9.0.0","exceljs":"^4.4.0","jsdom":"^25.0.1","mssql":"^11.0.1","mysql2":"^3.11.0","nodemailer":"^6.9.16","pdfkit":"^0.15.2","pg":"^8.13.0","sql.js":"^1.11.0"},
+"optionalDependencies":{"@resvg/resvg-js":"^2.6.2"}}
